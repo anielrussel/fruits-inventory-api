@@ -1,0 +1,6 @@
+@IpiCodingExam_HostAddress = http://localhost:5263
+
+GET {{IpiCodingExam_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
